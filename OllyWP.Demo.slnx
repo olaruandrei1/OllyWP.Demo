@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ollywp.demo.client/ollywp.demo.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="OllyWP.Demo.Server/OllyWP.Demo.Server.csproj" />
+</Solution>

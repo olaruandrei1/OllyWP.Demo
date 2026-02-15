@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ollywp.demo.client\\ollywp.demo.client.esproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OllyWP.Demo.Server\\OllyWP.Demo.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
